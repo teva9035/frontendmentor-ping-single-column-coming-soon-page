@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    font-size: 20px;
+    font-family: "Libre Franklin", sans-serif;
+}
+
+main {
+    margin: 50px 0;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-container {
+    margin-bottom: 60px;
+}
+
+.logo-container img {
+    width: 90px;
+}
+
+main h1 {
+    margin-bottom: 10px;
+
+    font-size: 48px;
+    font-weight: 200;
+
+    color: hsl(0, 0%, 59%);
+}
+
+.bold-text {
+    font-weight: 700;
+    color: #000;
+}
+
+main > p {
+    color: hsl(209, 33%, 12%);
+}
+
+.form-container {
+    margin: 30px 0 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.form-container input{
+    width: 390px;
+    padding: 20px 30px;
+
+    color: hsl(223, 100%, 88%);
+
+    border: 1px solid hsl(223, 100%, 88%);
+    outline: none;
+    border-radius: 35px;
+}
+
+.form-container .submit-btn {
+    width: 200px;
+    padding: 18px 20px;
+
+    color: #fff;
+    background-color: hsl(223, 87%, 63%);
+
+    letter-spacing: 1px;
+    font-size: 20px;
+    font-weight: 500;
+
+    border: none;
+    border-radius: 35px;
+
+    box-shadow: 1px 3px 11px 0px rgba(0,0,0,0.2);
+}
+
+.img-container {
+    width: 630px
+}
+
+.img-container img {
+    width: 100%;
+}
+
+footer {
+    padding: 50px;
+    text-align: center;
+}
+
+footer .solcial-links {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+footer .solcial-links a {
+    margin: 3px;
+    padding: 5px;
+
+    font-size: 12px;
+    color: hsl(223, 87%, 63%);
+
+    border: 1px solid hsl(223, 100%, 88%);
+    border-radius: 50%;
+}
+
+footer .copy-right-text {
+    font-size: 13px;
+    color: hsl(0, 0%, 59%);
+}
+
+
+@media (max-width: 375px) {
+    
+    main h1 {
+        font-size: 26px;
+    }
+
+    main > p {
+        font-size: 15px;
+    }
+
+    main .logo-container img {
+        width: 75px;
+    }
+
+    main .form-container {
+        flex-direction: column;
+    }
+
+    main .form-container input,
+    main .form-container .submit-btn {
+        width: 300px;
+        padding: 16px 20px; 
+     
+        font-size: 15px;
+    }
+
+    main .img-container {
+        width: 320px;
+    }
+}
